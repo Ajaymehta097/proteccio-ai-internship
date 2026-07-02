@@ -1,0 +1,31 @@
+=========================================
+CONFIDENTIAL - EMPLOYEE ONBOARDING FORM
+=========================================
+Date: 01-July-2026
+Company: Proteccio Data Solutions
+
+1. PERSONAL INFORMATION
+-----------------------------------------
+Employee Name: Rahul Sharma
+Department: AI Engineering
+Official Email: rahul.sharma@protecciodata.com
+Personal Email: rahul.test99@demo.in
+
+2. CONTACT DETAILS
+-----------------------------------------
+Primary Phone: 9876543210
+Alternate Phone: +91 9123456789
+
+3. GOVERNMENT IDENTITIES
+-----------------------------------------
+Please find the submitted identity numbers below for verification:
+PAN Card Number: ABCDE1234F
+Aadhaar Number: 1234 5678 9012
+
+4. PAYROLL & BANKING DETAILS
+-----------------------------------------
+Bank Name: State Bank of India
+Account Status: Active
+Corporate Credit Card Assigned: 4532 1111 2222 3333
+
+Note: This document contains highly sensitive data and should not be shared outside the HR department.
